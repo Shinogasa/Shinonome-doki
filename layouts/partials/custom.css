@@ -141,6 +141,25 @@ article.sn > .article-body h4 {
 }
 
 
+/* divider ショートコード: 中央にラベルを置いた太い区切り線。h2 の下線と同じ太さ・色にそろえる */
+article.sn > .article-body .labeled-divider {
+  align-items: center;
+  display: flex;
+  font-size: .9rem;
+  font-weight: 700;
+  gap: .75rem;
+  margin: 2.5rem 0;
+  text-align: center;
+}
+
+article.sn > .article-body .labeled-divider::before,
+article.sn > .article-body .labeled-divider::after {
+  border-top: .25rem solid #333;
+  content: "";
+  flex: 1;
+}
+
+
 /* youtube */
 
 /* 組み込みの youtube ショートコードはクラスの無い div で包むため、中の iframe から辿る */
