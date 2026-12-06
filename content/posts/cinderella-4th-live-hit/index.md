@@ -4,7 +4,7 @@ date: 2016-06-30 20:01:00
 slug: cinderella-4th-live-hit
 draft: False
 categories:
-  - Uncategorized
+  - シンデレラガールズ
 ---
 
 4th LIVE Tri Castle Storyまで約2ヶ月！ Cool jewelries! 003も発売され，先行申し込みシリアルが封入されているCDはすべて出揃いました． かなりの枚数のCDが売れているようで当選確率が非常に心配です・・・． 枚数で当選確率を上げられないなら他の方法であげるしかない！ ということで神頼みです． 
