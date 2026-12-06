@@ -1,8 +1,8 @@
 ---
-title: '持続可能な汁を検証したのと近況'
+title: '汁 Advent Calendar 2025は本当に持続可能だったのかをAIに検証させた(のと近況)'
 date: 2026-12-08T00:00:00+09:00
 slug: siru-advent-calendar-2025-assessment
-draft: true
+draft: false
 description: '汁 Advent Calendar 2025の全25本をAIに読ませて工数を査定し、総合ランキングと部門賞を発表する。初代の説明文にあった「記事ごとに査定が入ります」を復活させた企画。後半は地元の秋田に戻った近況。'
 categories:
   - 日記
