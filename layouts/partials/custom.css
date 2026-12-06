@@ -130,6 +130,16 @@ article.sn > .article-body blockquote p {
   line-height: 1.7;
 }
 
+/* h4: テーマでは本文と同じ大きさの太字で飾りが無く、太字（strong）と見分けにくいので点線の下線を付ける。
+   h2（太い下線）・h3（太い左線）とは線の種類で区別する */
+article.sn > .article-body h4 {
+  border-bottom: 1px dashed #333;
+  font-size: 1.05rem;
+  line-height: 1.5rem;
+  margin: 1.5rem 0 1rem;
+  padding-bottom: .25rem;
+}
+
 
 /* youtube */
 
