@@ -13,6 +13,8 @@ categories:
 
 こんにちは、しののめです。
 
+※この記事には、アフィリエイト広告のリンクが含まれています。
+
 Claude Codeのセッションが増えてくると、`/resume`の一覧から目的のセッションを探すのが大変になります。  
 そこで、ブランチを作ったら自動でセッションに名前を付け、付けた名前を画面に通知する仕組みを作りました。
 
@@ -280,7 +282,55 @@ modが読み込まれていなければ、名前も付かず、トーストも�
 
 {{< blogcard "https://github.com/Shinogasa/my-claude-code-settings/tree/main/mods/auto-rename" >}}
 
-それでは。
+## 関連する書籍
+
+記事で触れた内容に関連する書籍を、出版社の目次をもとに選びました。  
+modの作り方そのものを扱う本ではありません。
+
+CLAUDE.md、フック、プラグイン、セッション管理の基本を知りたい方向けです。
+
+<!-- START MoshimoAffiliateEasyLink -->
+<script type="text/javascript">
+(function(b,c,f,g,a,d,e){b.MoshimoAffiliateObject=a;
+b[a]=b[a]||function(){arguments.currentScript=c.currentScript
+||c.scripts[c.scripts.length-2];(b[a].q=b[a].q||[]).push(arguments)};
+c.getElementById(a)||(d=c.createElement(f),d.src=g,
+d.id=a,e=c.getElementsByTagName("body")[0],e.appendChild(d))})
+(window,document,"script","//dn.msmstatic.com/site/cardlink/bundle.js?20220329","msmaflink");
+msmaflink({"n":"Claude Code実践入門［生成AI深掘りガイド］","b":"","t":"","d":"https:\/\/m.media-amazon.com","c_p":"","p":["\/images\/I\/51RJkq3Ra4L._SL500_.jpg"],"u":{"u":"https:\/\/www.amazon.co.jp\/dp\/B0H1M3D1BX","t":"amazon","r_v":""},"v":"2.1","b_l":[{"id":1,"u_tx":"Amazonで見る","u_bc":"#f79256","u_url":"https:\/\/www.amazon.co.jp\/dp\/B0H1M3D1BX","a_id":1052536,"p_id":170,"pl_id":27060,"pc_id":185,"s_n":"amazon","u_so":1},{"id":2,"u_tx":"楽天市場で見る","u_bc":"#f76956","u_url":"https:\/\/search.rakuten.co.jp\/search\/mall\/Claude%20Code%E5%AE%9F%E8%B7%B5%E5%85%A5%E9%96%80%EF%BC%BB%E7%94%9F%E6%88%90AI%E6%B7%B1%E6%8E%98%E3%82%8A%E3%82%AC%E3%82%A4%E3%83%89%EF%BC%BD\/","a_id":1052522,"p_id":54,"pl_id":27059,"pc_id":54,"s_n":"rakuten","u_so":2},{"id":3,"u_tx":"Yahoo!ショッピングで見る","u_bc":"#66a7ff","u_url":"https:\/\/shopping.yahoo.co.jp\/search?first=1\u0026p=Claude%20Code%E5%AE%9F%E8%B7%B5%E5%85%A5%E9%96%80%EF%BC%BB%E7%94%9F%E6%88%90AI%E6%B7%B1%E6%8E%98%E3%82%8A%E3%82%AC%E3%82%A4%E3%83%89%EF%BC%BD","a_id":1052554,"p_id":1225,"pl_id":27061,"pc_id":1925,"s_n":"yahoo","u_so":3}],"eid":"pG6th","s":"s"});
+</script>
+<div id="msmaflink-pG6th">リンク</div>
+<!-- MoshimoAffiliateEasyLink END -->
+
+フックとプラグインに、それぞれ1章を割いている本です。
+
+<!-- START MoshimoAffiliateEasyLink -->
+<script type="text/javascript">
+(function(b,c,f,g,a,d,e){b.MoshimoAffiliateObject=a;
+b[a]=b[a]||function(){arguments.currentScript=c.currentScript
+||c.scripts[c.scripts.length-2];(b[a].q=b[a].q||[]).push(arguments)};
+c.getElementById(a)||(d=c.createElement(f),d.src=g,
+d.id=a,e=c.getElementsByTagName("body")[0],e.appendChild(d))})
+(window,document,"script","//dn.msmstatic.com/site/cardlink/bundle.js?20220329","msmaflink");
+msmaflink({"n":"完全解説！Claude Codeテクニック集 (技術の泉)","b":"","t":"","d":"https:\/\/m.media-amazon.com","c_p":"","p":["\/images\/I\/51y7U-eTSFL._SL500_.jpg"],"u":{"u":"https:\/\/www.amazon.co.jp\/dp\/B0GZ6MRWSG","t":"amazon","r_v":""},"v":"2.1","b_l":[{"id":1,"u_tx":"Amazonで見る","u_bc":"#f79256","u_url":"https:\/\/www.amazon.co.jp\/dp\/B0GZ6MRWSG","a_id":1052536,"p_id":170,"pl_id":27060,"pc_id":185,"s_n":"amazon","u_so":1},{"id":2,"u_tx":"楽天市場で見る","u_bc":"#f76956","u_url":"https:\/\/search.rakuten.co.jp\/search\/mall\/%E5%AE%8C%E5%85%A8%E8%A7%A3%E8%AA%AC%EF%BC%81Claude%20Code%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF%E9%9B%86%20(%E6%8A%80%E8%A1%93%E3%81%AE%E6%B3%89)\/","a_id":1052522,"p_id":54,"pl_id":27059,"pc_id":54,"s_n":"rakuten","u_so":2},{"id":3,"u_tx":"Yahoo!ショッピングで見る","u_bc":"#66a7ff","u_url":"https:\/\/shopping.yahoo.co.jp\/search?first=1\u0026p=%E5%AE%8C%E5%85%A8%E8%A7%A3%E8%AA%AC%EF%BC%81Claude%20Code%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF%E9%9B%86%20(%E6%8A%80%E8%A1%93%E3%81%AE%E6%B3%89)","a_id":1052554,"p_id":1225,"pl_id":27061,"pc_id":1925,"s_n":"yahoo","u_so":3}],"eid":"ZGCqL","s":"s"});
+</script>
+<div id="msmaflink-ZGCqL">リンク</div>
+<!-- MoshimoAffiliateEasyLink END -->
+
+modはTypeScriptでも書けます。TypeScriptを基礎から学びたい方向けです。
+
+<!-- START MoshimoAffiliateEasyLink -->
+<script type="text/javascript">
+(function(b,c,f,g,a,d,e){b.MoshimoAffiliateObject=a;
+b[a]=b[a]||function(){arguments.currentScript=c.currentScript
+||c.scripts[c.scripts.length-2];(b[a].q=b[a].q||[]).push(arguments)};
+c.getElementById(a)||(d=c.createElement(f),d.src=g,
+d.id=a,e=c.getElementsByTagName("body")[0],e.appendChild(d))})
+(window,document,"script","//dn.msmstatic.com/site/cardlink/bundle.js?20220329","msmaflink");
+msmaflink({"n":"プロを目指す人のためのTypeScript入門　安全なコードの書き方から高度な型の使い方まで Software Design plus","b":"","t":"","d":"https:\/\/m.media-amazon.com","c_p":"","p":["\/images\/I\/51BhhfT6IyL._SL500_.jpg"],"u":{"u":"https:\/\/www.amazon.co.jp\/dp\/B09Y527YPV","t":"amazon","r_v":""},"v":"2.1","b_l":[{"id":1,"u_tx":"Amazonで見る","u_bc":"#f79256","u_url":"https:\/\/www.amazon.co.jp\/dp\/B09Y527YPV","a_id":1052536,"p_id":170,"pl_id":27060,"pc_id":185,"s_n":"amazon","u_so":1},{"id":2,"u_tx":"楽天市場で見る","u_bc":"#f76956","u_url":"https:\/\/search.rakuten.co.jp\/search\/mall\/%E3%83%97%E3%83%AD%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%E4%BA%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AETypeScript%E5%85%A5%E9%96%80%E3%80%80%E5%AE%89%E5%85%A8%E3%81%AA%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9%E3%81%8B%E3%82%89%E9%AB%98%E5%BA%A6%E3%81%AA%E5%9E%8B%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%81%BE%E3%81%A7%20Software%20Design%20plus\/","a_id":1052522,"p_id":54,"pl_id":27059,"pc_id":54,"s_n":"rakuten","u_so":2},{"id":3,"u_tx":"Yahoo!ショッピングで見る","u_bc":"#66a7ff","u_url":"https:\/\/shopping.yahoo.co.jp\/search?first=1\u0026p=%E3%83%97%E3%83%AD%E3%82%92%E7%9B%AE%E6%8C%87%E3%81%99%E4%BA%BA%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AETypeScript%E5%85%A5%E9%96%80%E3%80%80%E5%AE%89%E5%85%A8%E3%81%AA%E3%82%B3%E3%83%BC%E3%83%89%E3%81%AE%E6%9B%B8%E3%81%8D%E6%96%B9%E3%81%8B%E3%82%89%E9%AB%98%E5%BA%A6%E3%81%AA%E5%9E%8B%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%81%BE%E3%81%A7%20Software%20Design%20plus","a_id":1052554,"p_id":1225,"pl_id":27061,"pc_id":1925,"s_n":"yahoo","u_so":3}],"eid":"1FudT","s":"s"});
+</script>
+<div id="msmaflink-1FudT">リンク</div>
+<!-- MoshimoAffiliateEasyLink END -->
 
 ## 参考
 
@@ -289,3 +339,5 @@ modが読み込まれていなければ、名前も付かず、トーストも�
 - [Hooks reference（Claude Code Docs）](https://code.claude.com/docs/en/hooks)
 
 動作を確認した環境は、macOSのClaude Code v2.1.358です。
+
+それでは。
