@@ -12,6 +12,7 @@
       {{ with .github }}<li><a href="{{ . }}" rel="noopener nofollow" target="_blank" aria-label="GitHub">{{ partial "icon.html" "github" }}</a></li>{{ end }}
     </ul>
     <div class="author-description">{{ .description | safeHTML }}</div>
+    {{ with site.GetPage "/about" }}<div class="author-about"><a href="{{ .RelPermalink }}">くわしいプロフィール</a></div>{{ end }}
   </div>
 </section>
 {{ end }}
