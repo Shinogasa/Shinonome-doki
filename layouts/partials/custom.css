@@ -186,3 +186,9 @@ img.thumb {
   width: 100%;
   object-fit: cover;
 }
+
+/* サイドバーのプロフィールから About ページへのリンク */
+.author-about {
+  font-size: .8rem;
+  margin-top: 1rem;
+}

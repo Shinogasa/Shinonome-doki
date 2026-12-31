@@ -1,0 +1,15 @@
+{{/* About ページ。記事ではないので、日付・シェアボタン・前後の記事・記事用の構造化データは出さない */}}
+{{ define "title" }}{{ .Title }} - {{ end }}
+
+{{ define "meta" }}
+{{ partial "single_meta.html" . }}
+{{ end }}
+
+{{ define "main" }}
+<article class="sn">
+  <header class="article-header">
+    <h1 class="title">{{ .Title }}</h1>
+  </header>
+  <div class="article-body">{{ .Content }}</div>
+</article>
+{{ end }}
